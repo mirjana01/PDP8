@@ -23,7 +23,6 @@ A C implementation of a simulator for the Digital Equipment Corporation (DEC) **
    ```bash
    gcc *.c -o pdp8.exe
    ```
-   *(Note: If your `.c` files are inside a `src/` folder, use `gcc src/*.c -Iinclude -o pdp8.exe` instead.)*
 
 3. Run the simulator:
    ```bash
