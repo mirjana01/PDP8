@@ -15,18 +15,18 @@ A C implementation of a simulator for the Digital Equipment Corporation (DEC) **
 ### Using GCC (Command Line)
 1. Clone the repository and navigate into the project folder:
    ```bash
-   git clone https://github.com
-   cd PDP8-simulator
+   git clone [https://github.com](https://github.com/mirjana01/PDP8)
+   cd PDP8simulator
    ```
 
 2. Compile the source files:
    ```bash
-   gcc *.c -o pdp8.exe
+   gcc *.c -o PDP8simulator.exe
    ```
 
 3. Run the simulator:
    ```bash
-   ./pdp8.exe
+   ./PDP8simulator.exe
    ```
 
 ### Using Code::Blocks
