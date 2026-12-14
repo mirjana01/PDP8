@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1623417990 source:c:\users\asus\onedrive\desktop\mirjana_albijanic_31_20_b_smijer\pdp8simulator\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<errno.h>
+
